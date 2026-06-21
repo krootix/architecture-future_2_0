@@ -1,0 +1,185 @@
+---
+stages:
+  - validate
+  - plan
+  - deploy
+  - destroy
+
+variables:
+  TERRAFORM_VERSION: "1.5.0"
+  TF_ROOT: ${CI_PROJECT_DIR}
+
+  # Базовые переменные (переопределяются в CI/CD переменных)
+  YC_TOKEN: ${YC_TOKEN}
+  YC_CLOUD_ID: ${YC_CLOUD_ID}
+  YC_FOLDER_ID: ${YC_FOLDER_ID}
+  YC_ACCESS_KEY: ${YC_ACCESS_KEY}
+  YC_SECRET_KEY: ${YC_SECRET_KEY}
+
+# Кэширование для ускорения
+cache:
+  key: "${CI_COMMIT_REF_SLUG}"
+  paths:
+    - .terraform/
+
+# Базовый образ с Terraform
+image:
+  name: hashicorp/terraform:${TERRAFORM_VERSION}
+  entrypoint:
+    - '/usr/bin/env'
+    - 'PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'
+
+# Шаблоны
+.terraform_init: &terraform_init
+  - terraform init \
+    -backend-config="access_key=${YC_ACCESS_KEY}" \
+    -backend-config="secret_key=${YC_SECRET_KEY}"
+
+# ---------- VALIDATE ----------
+validate:
+  stage: validate
+  script:
+    - cd ${TF_ROOT}
+    - terraform fmt -check -recursive
+    - terraform validate
+  only:
+    - merge_requests
+  allow_failure: false
+
+# ---------- PLAN ----------
+plan_dev:
+  stage: plan
+  script:
+    - cd ${TF_ROOT}/envs/dev
+    - *terraform_init
+    - terraform plan -var-file="terraform.tfvars" -out=plan.tfplan
+  artifacts:
+    paths:
+      - envs/dev/plan.tfplan
+    expire_in: 7 days
+  only:
+    - merge_requests
+    - main
+  environment:
+    name: dev
+
+plan_stage:
+  stage: plan
+  script:
+    - cd ${TF_ROOT}/envs/stage
+    - *terraform_init
+    - terraform plan -var-file="terraform.tfvars" -out=plan.tfplan
+  artifacts:
+    paths:
+      - envs/stage/plan.tfplan
+    expire_in: 7 days
+  only:
+    - merge_requests
+    - main
+  environment:
+    name: stage
+
+plan_prod:
+  stage: plan
+  script:
+    - cd ${TF_ROOT}/envs/prod
+    - *terraform_init
+    - terraform plan -var-file="terraform.tfvars" -out=plan.tfplan
+  artifacts:
+    paths:
+      - envs/prod/plan.tfplan
+    expire_in: 7 days
+  only:
+    - main
+    - tags
+  environment:
+    name: prod
+  when: manual
+
+# ---------- DEPLOY ----------
+deploy_dev:
+  stage: deploy
+  script:
+    - cd ${TF_ROOT}/envs/dev
+    - *terraform_init
+    - terraform apply -auto-approve plan.tfplan
+  dependencies:
+    - plan_dev
+  only:
+    - main
+  environment:
+    name: dev
+    action: start
+    url: http://dev.future20.ru
+
+deploy_stage:
+  stage: deploy
+  script:
+    - cd ${TF_ROOT}/envs/stage
+    - *terraform_init
+    - terraform apply -auto-approve plan.tfplan
+  dependencies:
+    - plan_stage
+  only:
+    - main
+  environment:
+    name: stage
+    action: start
+    url: http://stage.future20.ru
+  when: manual
+
+deploy_prod:
+  stage: deploy
+  script:
+    - cd ${TF_ROOT}/envs/prod
+    - *terraform_init
+    - terraform apply -auto-approve plan.tfplan
+  dependencies:
+    - plan_prod
+  only:
+    - tags
+  environment:
+    name: prod
+    action: start
+    url: https://prod.future20.ru
+  when: manual
+
+# ---------- DESTROY ----------
+destroy_dev:
+  stage: destroy
+  script:
+    - cd ${TF_ROOT}/envs/dev
+    - *terraform_init
+    - terraform destroy -auto-approve -var-file="terraform.tfvars"
+  only:
+    - main
+  when: manual
+  environment:
+    name: dev
+    action: stop
+
+destroy_stage:
+  stage: destroy
+  script:
+    - cd ${TF_ROOT}/envs/stage
+    - *terraform_init
+    - terraform destroy -auto-approve -var-file="terraform.tfvars"
+  only:
+    - main
+  when: manual
+  environment:
+    name: stage
+    action: stop
+
+destroy_prod:
+  stage: destroy
+  script:
+    - cd ${TF_ROOT}/envs/prod
+    - *terraform_init
+    - terraform destroy -auto-approve -var-file="terraform.tfvars"
+  only:
+    - main
+  when: manual
+  environment:
+    name: prod
+    action: stop

@@ -1,0 +1,183 @@
+@startuml
+!theme plain
+skinparam backgroundColor #FEFEFE
+skinparam Box {
+  BackgroundColor #F8F9FA
+  BorderColor #DEE2E6
+  FontColor #212529
+  FontStyle bold
+}
+skinparam Arrow {
+  Color #6C757D
+  FontColor #6C757D
+}
+skinparam Note {
+  BackgroundColor #FFF9C4
+  BorderColor #F57F17
+  FontColor #212529
+}
+skinparam Rectangle {
+  BackgroundColor #E3F2FD
+  BorderColor #1565C0
+  FontColor #0D47A1
+}
+skinparam title {
+  BackgroundColor #FFFFFF
+  BorderColor #1565C0
+  FontColor #1A237E
+  FontSize 20
+  FontStyle bold
+}
+
+title Стратегический роадмап внедрения Data Mesh\n"Будущее 2.0" — 2026-2029
+
+' ============================================
+' ФАЗА 1: ПОДГОТОВКА (0-3 МЕС)
+' ============================================
+rectangle "Фаза 1: Подготовка и стратегия\n(0-3 мес)" as P1 #E3F2FD
+
+rectangle "Аудит данных\nи инвентаризация" as P1_1 #BBDEFB
+rectangle "Определение доменов\nи владельцев" as P1_2 #BBDEFB
+rectangle "Разработка стратегии\nData Mesh" as P1_3 #BBDEFB
+rectangle "Выбор технологического\nстека" as P1_4 #BBDEFB
+rectangle "Обучение и найм\nключевых ролей" as P1_5 #BBDEFB
+rectangle "Создание Data\nGovernance Framework" as P1_6 #BBDEFB
+
+P1_1 --> P1_2
+P1_2 --> P1_3
+P1_3 --> P1_4
+P1_4 --> P1_5
+P1_5 --> P1_6
+
+note right of P1_1
+  <b>Бизнес-цель:</b>
+  Создание фундамента
+  для трансформации
+end note
+
+' ============================================
+' ФАЗА 2: ПИЛОТ (3-9 МЕС)
+' ============================================
+rectangle "Фаза 2: Пилотный проект\n(3-9 мес)" as P2 #F3E5F5
+
+rectangle "Выбор 2-х пилотных\nдоменов" as P2_1 #E1BEE7
+rectangle "Формирование кросс-\nфункциональных команд" as P2_2 #E1BEE7
+rectangle "Разработка пилотных\nData Products" as P2_3 #E1BEE7
+rectangle "Внедрение событийной\nплатформы" as P2_4 #E1BEE7
+rectangle "Создание\nData Catalog" as P2_5 #E1BEE7
+rectangle "Тестирование и\nобратная связь" as P2_6 #E1BEE7
+rectangle "Оценка результатов\nпилота" as P2_7 #E1BEE7
+
+P2_1 --> P2_2
+P2_2 --> P2_3
+P2_3 --> P2_4
+P2_4 --> P2_5
+P2_5 --> P2_6
+P2_6 --> P2_7
+
+note right of P2_1
+  <b>Бизнес-цель:</b>
+  Доказательство концепции
+  и быстрые победы
+end note
+
+rectangle "Ключевые роли:\nData Product Owner\nData Engineer\nBI-аналитик" as P2_Roles #FFF9C4
+P2_2 --> P2_Roles
+
+' ============================================
+' ФАЗА 3: МАСШТАБИРОВАНИЕ (9-24 МЕС)
+' ============================================
+rectangle "Фаза 3: Масштабирование\n(9-24 мес)" as P3 #E8F5E9
+
+rectangle "Распространение\nна все домены" as P3_1 #C8E6C9
+rectangle "Стандартизация\nData Products" as P3_2 #C8E6C9
+rectangle "Внедрение\nSelf-Service BI" as P3_3 #C8E6C9
+rectangle "Автоматизация\nData Quality" as P3_4 #C8E6C9
+rectangle "Интеграция с\nлегаси-системами" as P3_5 #C8E6C9
+rectangle "Обучение\nкоманд" as P3_6 #C8E6C9
+rectangle "Мониторинг и\nоптимизация" as P3_7 #C8E6C9
+
+P3_1 --> P3_2
+P3_2 --> P3_3
+P3_3 --> P3_4
+P3_4 --> P3_5
+P3_5 --> P3_6
+P3_6 --> P3_7
+
+note right of P3_1
+  <b>Бизнес-цель:</b>
+  Повышение эффективности
+  и скорости принятия решений
+end note
+
+rectangle "Ключевые результаты:\n80% отчетов в Self-Service\nсокращение времени аналитики на 60%" as P3_Results #FFF3E0
+P3_3 --> P3_Results
+
+' ============================================
+' ФАЗА 4: ЗРЕЛОСТЬ (24-36 МЕС)
+' ============================================
+rectangle "Фаза 4: Зрелость и оптимизация\n(24-36 мес)" as P4 #FFF3E0
+
+rectangle "Полный отказ от\nлегаси DWH" as P4_1 #FFE0B2
+rectangle "Расширение Data\nProduct экосистемы" as P4_2 #FFE0B2
+rectangle "Внедрение Federated\nGovernance" as P4_3 #FFE0B2
+rectangle "Автоматизация\nML-пайплайнов" as P4_4 #FFE0B2
+rectangle "Интеграция новых\nбизнес-направлений" as P4_5 #FFE0B2
+rectangle "Регулярный аудит\nData Quality" as P4_6 #FFE0B2
+rectangle "Постоянная\nоптимизация" as P4_7 #FFE0B2
+
+P4_1 --> P4_2
+P4_2 --> P4_3
+P4_3 --> P4_4
+P4_4 --> P4_5
+P4_5 --> P4_6
+P4_6 --> P4_7
+
+note right of P4_1
+  <b>Бизнес-цель:</b>
+  Полная трансформация
+  и готовность к масштабированию
+end note
+
+rectangle "Ключевые результаты:\n100% Self-Service BI\n99.95% доступность\nинтеграция партнеров за дни" as P4_Results #FFF3E0
+P4_2 --> P4_Results
+
+' ============================================
+' СВЯЗИ МЕЖДУ ФАЗАМИ
+' ============================================
+P1_5 -down-> P2_Roles
+P2_7 -down-> P3_1
+P3_7 -down-> P4_1
+
+' ============================================
+' ВРЕМЕННАЯ ШКАЛА
+' ============================================
+note bottom of P1
+  <b>2026</b>
+end note
+
+note bottom of P2
+  <b>2026-2027</b>
+end note
+
+note bottom of P3
+  <b>2027-2028</b>
+end note
+
+note bottom of P4
+  <b>2028-2029</b>
+end note
+
+' ============================================
+' ЛЕГЕНДА
+' ============================================
+legend right
+  | <b>Легенда</b> |
+  | <#BBDEFB> Этапы внедрения |
+  | <#FFF9C4> Ключевые роли |
+  | <#FFF3E0> Ключевые результаты |
+  | <#E8F5E9> Бизнес-цели |
+  | ---> Переход между этапами |
+end legend
+
+@enduml
