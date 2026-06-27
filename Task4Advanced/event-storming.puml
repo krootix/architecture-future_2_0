@@ -1,0 +1,168 @@
+@startuml EventStorming
+!theme plain
+skinparam backgroundColor #FEFEFE
+skinparam sequence {
+  ArrowColor #6A1B9A
+  LifeLineBorderColor #6A1B9A
+  LifeLineBackgroundColor #F3E5F5
+}
+skinparam participant {
+  BackgroundColor #E3F2FD
+  BorderColor #1565C0
+  FontColor #0D47A1
+}
+skinparam note {
+  BackgroundColor #FFF9C4
+  BorderColor #F57F17
+  FontColor #212529
+  FontSize 12
+}
+skinparam title {
+  BackgroundColor #FFFFFF
+  BorderColor #1565C0
+  FontColor #1A237E
+  FontSize 16
+  FontStyle bold
+}
+
+title Event Storming диаграмма "Будущее 2.0"
+
+participant "Медицинский\nдомен" as M #E8F5E9
+participant "Домен\nклиник" as C #F3E5F5
+participant "Финтех-\nдомен" as F #FFF3E0
+participant "ИИ-домен" as AI #FCE4EC
+participant "Домен\nаналитики" as A #E3F2FD
+
+' ============================================
+' ПОТОК 1: РЕГИСТРАЦИЯ ПАЦИЕНТА
+' ============================================
+note over M: 1. РЕГИСТРАЦИЯ ПАЦИЕНТА
+M -> A: PatientRegistered
+M -> C: PatientRegistered
+M -> F: PatientRegistered
+
+note over M: 2. СОЗДАНИЕ МЕДИЦИНСКОЙ КАРТЫ
+M -> A: MedicalCardCreated
+M -> AI: MedicalCardCreated
+
+' ============================================
+' ПОТОК 2: ЗАПИСЬ НА ПРИЕМ
+' ============================================
+note over M: 3. ЗАПИСЬ НА ПРИЕМ
+M -> C: AppointmentScheduled
+M -> A: AppointmentScheduled
+
+note over M: 4. ЗАВЕРШЕНИЕ ПРИЕМА
+M -> A: AppointmentCompleted
+M -> C: AppointmentCompleted
+
+' ============================================
+' ПОТОК 3: ДИАГНОСТИКА
+' ============================================
+note over M: 5. ДИАГНОСТИКА
+M -> AI: DiagnosticStarted
+AI -> M: AIDiagnosticCompleted
+
+note over M: 6. ДОБАВЛЕНИЕ РЕЗУЛЬТАТА
+M -> A: DiagnosticResultAdded
+M -> AI: DiagnosticResultAdded
+
+note over M: 7. ВЕРИФИКАЦИЯ РЕЗУЛЬТАТА
+M -> A: DiagnosticResultVerified
+M -> C: DiagnosticResultVerified
+
+' ============================================
+' ПОТОК 4: МЕДИЦИНСКИЕ ИЗОБРАЖЕНИЯ
+' ============================================
+note over M: 8. ЗАГРУЗКА ИЗОБРАЖЕНИЯ
+M -> AI: ImageUploaded
+M -> A: ImageUploaded
+
+note over AI: 9. ОБРАБОТКА ИЗОБРАЖЕНИЯ
+AI -> M: ImageProcessed
+AI -> A: ImageProcessed
+
+' ============================================
+' ПОТОК 5: ЛЕЧЕНИЕ
+' ============================================
+note over M: 10. НАЗНАЧЕНИЕ ЛЕЧЕНИЯ
+M -> C: TreatmentPrescribed
+M -> F: TreatmentPrescribed
+M -> A: TreatmentPrescribed
+
+note over C: 11. ОТПУСК ЛЕКАРСТВ
+C -> M: DrugDispensed
+C -> F: DrugDispensed
+C -> A: DrugDispensed
+
+note over M: 12. ЗАВЕРШЕНИЕ ЛЕЧЕНИЯ
+M -> A: TreatmentCompleted
+
+' ============================================
+' ПОТОК 6: ФИНТЕХ-ОПЕРАЦИИ
+' ============================================
+note over F: 13. ОТКРЫТИЕ СЧЕТА
+F -> A: AccountCreated
+F -> C: AccountCreated
+
+note over F: 14. БЛОКИРОВКА СЧЕТА
+F -> A: AccountBlocked
+F -> C: AccountBlocked
+
+note over F: 15. СОЗДАНИЕ КРЕДИТНОГО ДОГОВОРА
+F -> A: CreditAgreementCreated
+
+note over F: 16. ОДОБРЕНИЕ КРЕДИТНОГО ДОГОВОРА
+F -> A: CreditAgreementApproved
+
+note over F: 17. ВЕРИФИКАЦИЯ КЛИЕНТА
+F -> A: ClientVerified
+F -> C: ClientVerified
+
+note over F: 18. ВЫПУСК СТРАХОВОГО ПОЛИСА
+F -> A: InsurancePolicyIssued
+F -> C: InsurancePolicyIssued
+
+note over F: 19. ОБРАБОТКА ПЛАТЕЖА
+F -> A: PaymentProcessed
+F -> M: PaymentProcessed
+
+note over F: 20. ЗАВЕРШЕНИЕ ТРАНЗАКЦИИ
+F -> A: TransactionCompleted
+
+' ============================================
+' ПОТОК 7: УПРАВЛЕНИЕ КЛИНИКАМИ
+' ============================================
+note over C: 21. ПРИЕМ ВРАЧА НА РАБОТУ
+C -> A: DoctorHired
+C -> M: DoctorHired
+
+note over C: 22. ИСПОЛЬЗОВАНИЕ ТОВАРА
+C -> A: InventoryUsed
+
+note over C: 23. СОЗДАНИЕ РАСПИСАНИЯ
+C -> A: ScheduleCreated
+C -> M: ScheduleCreated
+
+' ============================================
+' ПОТОК 8: АНАЛИТИКА
+' ============================================
+note over A: 24. ОБНОВЛЕНИЕ ВИТРИНЫ ДАННЫХ
+A -> A: DataMartUpdated
+
+note over A: 25. ГЕНЕРАЦИЯ ОТЧЕТА
+A -> A: ReportGenerated
+
+' ============================================
+' ЛЕГЕНДА
+' ============================================
+legend right
+  | <b>Цвет</b> | <b>Домен</b> |
+  | <#E8F5E9> Зеленый | Медицинский домен |
+  | <#F3E5F5> Фиолетовый | Домен клиник |
+  | <#FFF3E0> Оранжевый | Финтех-домен |
+  | <#FCE4EC> Розовый | ИИ-домен |
+  | <#E3F2FD> Синий | Домен аналитики |
+end legend
+
+@enduml

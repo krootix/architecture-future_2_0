@@ -1,0 +1,202 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
+  <diagram id="data-mesh-roadmap" name="Стратегический роадмап Data Mesh">
+    <mxGraphModel dx="1823" dy="1090" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=24;fontStyle=1;fontColor=#1A237E" value="Стратегический роадмап внедрения Data Mesh" vertex="1">
+          <mxGeometry height="40" width="800" x="400" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#455A64" value="Будущее 2.0 — 2026-2029" vertex="1">
+          <mxGeometry height="30" width="400" x="600" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="phase1" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontSize=14;fontStyle=1;startSize=30;swimlaneSize=30" value="Фаза 1: Подготовка и стратегия (0-3 мес)" vertex="1">
+          <mxGeometry height="140" width="1520" x="40" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-1" parent="phase1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontSize=11;align=center" value="Аудит данных и инвентаризация" vertex="1">
+          <mxGeometry height="40" width="140" x="50" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-2" parent="phase1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontSize=11;align=center" value="Определение доменов и владельцев" vertex="1">
+          <mxGeometry height="40" width="140" x="220" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-3" parent="phase1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontSize=11;align=center" value="Разработка стратегии Data Mesh" vertex="1">
+          <mxGeometry height="40" width="140" x="390" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-4" parent="phase1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontSize=11;align=center" value="Выбор технологического стека" vertex="1">
+          <mxGeometry height="40" width="140" x="560" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-5" parent="phase1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontSize=11;align=center" value="Обучение и найм ключевых ролей" vertex="1">
+          <mxGeometry height="40" width="140" x="730" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-6" parent="phase1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontSize=11;align=center" value="Создание Data Governance Framework" vertex="1">
+          <mxGeometry height="40" width="140" x="900" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-biz" parent="phase1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontSize=11;fontStyle=1;align=center" value="Бизнес-цель: Создание фундамента для трансформации" vertex="1">
+          <mxGeometry height="40" width="360" x="1100" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-arrow1" edge="1" parent="phase1" source="p1-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=2" target="p1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-arrow2" edge="1" parent="phase1" source="p1-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=2" target="p1-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-arrow3" edge="1" parent="phase1" source="p1-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=2" target="p1-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-arrow4" edge="1" parent="phase1" source="p1-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=2" target="p1-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-arrow5" edge="1" parent="phase1" source="p1-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=2" target="p1-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontSize=14;fontStyle=1;startSize=30;swimlaneSize=30" value="Фаза 2: Пилотный проект (3-9 мес)" vertex="1">
+          <mxGeometry height="180" width="1520" x="40" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-1" parent="phase2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontSize=11;align=center" value="Выбор 2-х пилотных доменов" vertex="1">
+          <mxGeometry height="50" width="160" x="40" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="yr0QOtjTYzKmC8St3uTV-1" edge="1" parent="phase2" source="p2-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="p2-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-2" parent="phase2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontSize=11;align=center" value="Формирование кросс-функциональных команд" vertex="1">
+          <mxGeometry height="50" width="160" x="230" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-3" parent="phase2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontSize=11;align=center" value="Разработка пилотных Data Products" vertex="1">
+          <mxGeometry height="50" width="160" x="420" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-4" parent="phase2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontSize=11;align=center" value="Внедрение событийной платформы" vertex="1">
+          <mxGeometry height="50" width="160" x="610" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-5" parent="phase2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontSize=11;align=center" value="Создание Data Catalog" vertex="1">
+          <mxGeometry height="50" width="160" x="800" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-6" parent="phase2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontSize=11;align=center" value="Тестирование и обратная связь" vertex="1">
+          <mxGeometry height="50" width="160" x="990" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-7" parent="phase2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontSize=11;align=center" value="Оценка результатов пилота" vertex="1">
+          <mxGeometry height="50" width="160" x="1180" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-biz" parent="phase2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontSize=11;fontStyle=1;align=center" value="Бизнес-цель: Доказательство концепции и быстрые победы" vertex="1">
+          <mxGeometry height="50" width="160" x="1350" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-roles" parent="phase2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#F57F17;fontSize=10;fontStyle=1;align=center" value="Ключевые роли: Data Product Owner, Data Engineer, BI-аналитик" vertex="1">
+          <mxGeometry height="35" width="660" x="430" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-arrow1" edge="1" parent="phase2" source="p2-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6A1B9A;strokeWidth=2" target="p2-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-arrow2" edge="1" parent="phase2" source="p2-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6A1B9A;strokeWidth=2" target="p2-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-arrow3" edge="1" parent="phase2" source="p2-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6A1B9A;strokeWidth=2" target="p2-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-arrow4" edge="1" parent="phase2" source="p2-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6A1B9A;strokeWidth=2" target="p2-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-arrow5" edge="1" parent="phase2" source="p2-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6A1B9A;strokeWidth=2" target="p2-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-arrow6" edge="1" parent="phase2" source="p2-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6A1B9A;strokeWidth=2" target="p2-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phase3" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontSize=14;fontStyle=1;startSize=30;swimlaneSize=30" value="Фаза 3: Масштабирование (9-24 мес)" vertex="1">
+          <mxGeometry height="200" width="1520" x="40" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-1" parent="phase3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="Распространение на все домены" vertex="1">
+          <mxGeometry height="50" width="160" x="40" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-2" parent="phase3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="Стандартизация Data Products" vertex="1">
+          <mxGeometry height="50" width="160" x="230" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-3" parent="phase3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="Внедрение Self-Service BI" vertex="1">
+          <mxGeometry height="50" width="160" x="420" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-4" parent="phase3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="Автоматизация Data Quality" vertex="1">
+          <mxGeometry height="50" width="160" x="610" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-5" parent="phase3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="Интеграция с легаси-системами" vertex="1">
+          <mxGeometry height="50" width="160" x="800" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-6" parent="phase3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="Обучение команд" vertex="1">
+          <mxGeometry height="50" width="160" x="990" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-7" parent="phase3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="Мониторинг и оптимизация" vertex="1">
+          <mxGeometry height="50" width="160" x="1180" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-biz" parent="phase3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#F57F17;fontSize=11;fontStyle=1;align=center" value="Бизнес-цель: Повышение эффективности и скорости принятия решений" vertex="1">
+          <mxGeometry height="65" width="150" x="1360" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-results" parent="phase3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=10;fontStyle=1;align=center" value="Ключевые результаты: 80% отчетов в Self-Service, сокращение времени аналитики на 60%" vertex="1">
+          <mxGeometry height="35" width="740" x="380" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-arrow1" edge="1" parent="phase3" source="p3-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=2" target="p3-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-arrow2" edge="1" parent="phase3" source="p3-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=2" target="p3-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-arrow3" edge="1" parent="phase3" source="p3-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=2" target="p3-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-arrow4" edge="1" parent="phase3" source="p3-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=2" target="p3-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-arrow5" edge="1" parent="phase3" source="p3-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=2" target="p3-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-arrow6" edge="1" parent="phase3" source="p3-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=2" target="p3-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phase4" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=14;fontStyle=1;startSize=30;swimlaneSize=30" value="Фаза 4: Зрелость и оптимизация (24-36 мес)" vertex="1">
+          <mxGeometry height="180" width="1520" x="40" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-1" parent="phase4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Полный отказ от легаси DWH" vertex="1">
+          <mxGeometry height="50" width="160" x="40" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-2" parent="phase4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Расширение Data Product экосистемы" vertex="1">
+          <mxGeometry height="50" width="160" x="230" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-3" parent="phase4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Внедрение Federated Governance" vertex="1">
+          <mxGeometry height="50" width="160" x="420" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-4" parent="phase4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Автоматизация ML-пайплайнов" vertex="1">
+          <mxGeometry height="50" width="160" x="610" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-5" parent="phase4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Интеграция новых бизнес-направлений" vertex="1">
+          <mxGeometry height="50" width="160" x="800" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-6" parent="phase4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Регулярный аудит Data Quality" vertex="1">
+          <mxGeometry height="50" width="160" x="990" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-7" parent="phase4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Постоянная оптимизация" vertex="1">
+          <mxGeometry height="50" width="160" x="1180" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-biz" parent="phase4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#F57F17;fontSize=11;fontStyle=1;align=center" value="Бизнес-цель: Полная трансформация и готовность к масштабированию" vertex="1">
+          <mxGeometry height="55" width="140" x="1360" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-results" parent="phase4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=10;fontStyle=1;align=center" value="Ключевые результаты: 100% Self-Service BI, 99.95% доступность, интеграция новых партнеров за дни" vertex="1">
+          <mxGeometry height="35" width="640" x="430" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-arrow1" edge="1" parent="phase4" source="p4-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2" target="p4-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-arrow2" edge="1" parent="phase4" source="p4-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2" target="p4-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-arrow3" edge="1" parent="phase4" source="p4-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2" target="p4-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-arrow4" edge="1" parent="phase4" source="p4-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2" target="p4-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-arrow5" edge="1" parent="phase4" source="p4-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2" target="p4-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-arrow6" edge="1" parent="phase4" source="p4-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2" target="p4-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

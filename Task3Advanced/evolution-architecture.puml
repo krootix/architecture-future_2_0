@@ -1,0 +1,198 @@
+@startuml
+!theme plain
+skinparam backgroundColor #FEFEFE
+skinparam Box {
+  BackgroundColor #F8F9FA
+  BorderColor #DEE2E6
+  FontColor #212529
+  FontStyle bold
+}
+skinparam Arrow {
+  Color #6C757D
+  FontColor #6C757D
+}
+skinparam Note {
+  BackgroundColor #FFF9C4
+  BorderColor #F57F17
+  FontColor #212529
+}
+skinparam Rectangle {
+  BackgroundColor #E3F2FD
+  BorderColor #1565C0
+  FontColor #0D47A1
+}
+skinparam title {
+  BackgroundColor #FFFFFF
+  BorderColor #1565C0
+  FontColor #1A237E
+  FontSize 20
+  FontStyle bold
+}
+
+title Эволюция архитектуры "Будущее 2.0" при масштабировании
+
+' ============================================
+' СРЕЗ 1: ТЕКУЩЕЕ СОСТОЯНИЕ (AS-IS)
+' ============================================
+rectangle "Срез 1: Текущее состояние (AS-IS)" as Current #E3F2FD {
+
+  rectangle "Легаси-системы" #FFCDD2 {
+    rectangle "DWH SQL Server 2008" as LegacyDWH
+    rectangle "ESB Apache Camel" as LegacyESB
+    rectangle "PowerBuilder" as LegacyPB
+    rectangle "Power BI (legacy)" as LegacyBI
+  }
+
+  rectangle "Монолитная логика" #FFE0B2 {
+    rectangle "Бизнес-логика в DWH" as LogicDWH
+    rectangle "Интеграции через ESB" as LogicESB
+  }
+
+  rectangle "Клиентские интерфейсы" #BBDEFB {
+    rectangle "PowerBuilder UI" as PBUI
+    rectangle "Power BI отчеты" as BIReports
+  }
+
+  LegacyDWH -down-> LegacyESB
+  LegacyESB -down-> LegacyPB
+  LegacyESB -down-> LegacyBI
+  PBUI -up-> LegacyPB
+  BIReports -up-> LegacyBI
+}
+
+' ============================================
+' СРЕЗ 2: ПРОМЕЖУТОЧНОЕ СОСТОЯНИЕ (TRANSITION)
+' ============================================
+rectangle "Срез 2: Промежуточное состояние (Transition)" as Transition #FFF3E0 {
+
+  rectangle "Новые домены (пилот)" #C8E6C9 {
+    rectangle "Медицинский домен" as MedDomain
+    rectangle "Финтех-домен" as FinDomain
+  }
+
+  rectangle "Событийная платформа" #FFE0B2 {
+    rectangle "Apache Kafka" as Kafka
+    rectangle "Schema Registry" as SchemaReg
+  }
+
+  rectangle "Антикоррупционные слои" #FFCDD2 {
+    rectangle "DWH Adapter" as DWHAdapter
+    rectangle "ESB Adapter" as ESBAdapter
+    rectangle "PB Adapter" as PBAdapter
+  }
+
+  rectangle "Легаси-системы (частично)" #FFCDD2 {
+    rectangle "DWH SQL Server 2008" as LegacyDWH2
+    rectangle "ESB Apache Camel" as LegacyESB2
+    rectangle "PowerBuilder" as LegacyPB2
+  }
+
+  rectangle "Новые интерфейсы" #BBDEFB {
+    rectangle "React Web Portal" as ReactUI
+    rectangle "React Native App" as MobileUI
+  }
+
+  MedDomain -down-> Kafka
+  FinDomain -down-> Kafka
+  Kafka -down-> DWHAdapter
+  Kafka -down-> ESBAdapter
+  Kafka -down-> PBAdapter
+  DWHAdapter -down-> LegacyDWH2
+  ESBAdapter -down-> LegacyESB2
+  PBAdapter -down-> LegacyPB2
+  ReactUI -up-> MedDomain
+  MobileUI -up-> MedDomain
+}
+
+' ============================================
+' СРЕЗ 3: ЦЕЛЕВОЕ СОСТОЯНИЕ (TO-BE)
+' ============================================
+rectangle "Срез 3: Целевое состояние (TO-BE)" as Target #E8F5E9 {
+
+  rectangle "Все домены (масштабирование)" #C8E6C9 {
+    rectangle "Медицинский домен" as MedDomainFull
+    rectangle "Финтех-домен" as FinDomainFull
+    rectangle "Домен клиник" as ClinicDomain
+    rectangle "Домен аналитики" as AnalyticsDomain
+    rectangle "ИИ-домен" as AIDomain
+  }
+
+  rectangle "Событийная платформа" #FFE0B2 {
+    rectangle "Apache Kafka (кластер)" as KafkaFull
+    rectangle "Kafka Streams" as KafkaStreams
+    rectangle "Schema Registry" as SchemaRegFull
+    rectangle "DLQ Manager" as DLQ
+  }
+
+  rectangle "Хранилища данных" #A5D6A7 {
+    rectangle "PostgreSQL (операционные)" as Postgres
+    rectangle "ClickHouse (аналитика)" as ClickHouse
+    rectangle "S3 / Object Storage" as S3
+    rectangle "Redis Cache" as Redis
+    rectangle "Elasticsearch" as ES
+  }
+
+  rectangle "Новые направления" #90CAF9 {
+    rectangle "Фармацевтические партнеры" as Pharma
+    rectangle "Производители оборудования" as Equipment
+    rectangle "Новые регионы" as Regions
+  }
+
+  rectangle "Полностью отказались" #FFCDD2 {
+    rectangle "SQL Server 2008 (отключен)" as DWHGone
+    rectangle "Apache Camel (отключен)" as ESBGone
+    rectangle "PowerBuilder (отключен)" as PBGone
+  }
+
+  rectangle "Self-Service BI" #BBDEFB {
+    rectangle "Портал самообслуживания" as SelfService
+    rectangle "Мобильное приложение" as MobileFull
+  }
+
+  MedDomainFull -down-> KafkaFull
+  FinDomainFull -down-> KafkaFull
+  ClinicDomain -down-> KafkaFull
+  AnalyticsDomain -down-> KafkaFull
+  AIDomain -down-> KafkaFull
+
+  KafkaFull -down-> Postgres
+  KafkaFull -down-> ClickHouse
+  KafkaFull -down-> S3
+  KafkaFull -down-> Redis
+  KafkaFull -down-> ES
+
+  Pharma -up-> KafkaFull
+  Equipment -up-> KafkaFull
+  Regions -up-> KafkaFull
+
+  SelfService -up-> AnalyticsDomain
+  MobileFull -up-> MedDomainFull
+  MobileFull -up-> ClinicDomain
+
+  DWHGone -[#C62828,dashed]-> KafkaFull
+  ESBGone -[#C62828,dashed]-> KafkaFull
+  PBGone -[#C62828,dashed]-> KafkaFull
+}
+
+' ============================================
+' СТРЕЛКИ ЭВОЛЮЦИИ
+' ============================================
+Current -down-> Transition : "Миграция\n(0-18 мес)"
+Transition -down-> Target : "Масштабирование\n(18-36 мес)"
+
+' ============================================
+' ЛЕГЕНДА
+' ============================================
+legend right
+  | <b>Легенда</b> |
+  | <#E3F2FD> Текущее состояние </#E3F2FD> |
+  | <#FFF3E0> Промежуточное состояние </#FFF3E0> |
+  | <#E8F5E9> Целевое состояние </#E8F5E9> |
+  | <#FFCDD2> Легаси-системы </#FFCDD2> |
+  | <#C8E6C9> Новые домены </#C8E6C9> |
+  | <#90CAF9> Новые направления </#90CAF9> |
+  | ---> Эволюция архитектуры |
+  | ---> Отказ от легаси |
+end legend
+
+@enduml

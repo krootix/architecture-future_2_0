@@ -1,0 +1,259 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
+  <diagram id="tech-radar" name="Технический радар Будущее 2.0">
+    <mxGraphModel dx="1914" dy="1144" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=24;fontStyle=1;fontColor=#1A237E" value="Технический радар &quot;Будущее 2.0&quot;" vertex="1">
+          <mxGeometry height="40" width="600" x="600" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#455A64" value="Целевой технологический стек на 2026-2029 гг." vertex="1">
+          <mxGeometry height="30" width="600" x="600" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="quadrant1" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontSize=16;fontStyle=1;startSize=35;swimlaneSize=35" value="Языки программирования" vertex="1">
+          <mxGeometry height="300" width="420" x="40" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-adopt" parent="quadrant1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4CAF50;strokeColor=#2E7D32;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Adopt" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-a1" parent="quadrant1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="Go (Fintech)" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-a2" parent="quadrant1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="Java (Kafka, Core)" vertex="1">
+          <mxGeometry height="30" width="160" x="233" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-a3" parent="quadrant1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="Python (AI/ML)" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-a4" parent="quadrant1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="TypeScript (Frontend)" vertex="1">
+          <mxGeometry height="30" width="160" x="233" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-trial" parent="quadrant1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF9800;strokeColor=#E65100;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Trial" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-t1" parent="quadrant1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Rust (High-perf services)" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-t2" parent="quadrant1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Kotlin (Android)" vertex="1">
+          <mxGeometry height="30" width="160" x="233" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-assess" parent="quadrant1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9E9E9E;strokeColor=#424242;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Assess" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-as1" parent="quadrant1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;fontSize=11;align=center" value="GraphQL" vertex="1">
+          <mxGeometry height="30" width="120" x="60" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="quadrant2" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontSize=16;fontStyle=1;startSize=35;swimlaneSize=35" value="Фреймворки и библиотеки" vertex="1">
+          <mxGeometry height="300" width="420" x="500" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-adopt" parent="quadrant2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4CAF50;strokeColor=#2E7D32;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Adopt" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-a1" parent="quadrant2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontSize=11;align=center" value="Spring Boot (Java)" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-a2" parent="quadrant2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontSize=11;align=center" value="React (Frontend)" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-a3" parent="quadrant2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontSize=11;align=center" value="Gin (Go)" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-a4" parent="quadrant2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontSize=11;align=center" value="TensorFlow/PyTorch (AI)" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-trial" parent="quadrant2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF9800;strokeColor=#E65100;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Trial" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-t1" parent="quadrant2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Django (Python)" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-t2" parent="quadrant2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="NestJS (Node.js)" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-assess" parent="quadrant2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9E9E9E;strokeColor=#424242;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Assess" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-as1" parent="quadrant2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;fontSize=11;align=center" value="Quarkus" vertex="1">
+          <mxGeometry height="30" width="120" x="60" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="quadrant3" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontSize=16;fontStyle=1;startSize=35;swimlaneSize=35" value="Данные и хранилища" vertex="1">
+          <mxGeometry height="300" width="420" x="960" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-adopt" parent="quadrant3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4CAF50;strokeColor=#2E7D32;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Adopt" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-a1" parent="quadrant3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="PostgreSQL" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-a2" parent="quadrant3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="ClickHouse" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-a3" parent="quadrant3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="Redis" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-a4" parent="quadrant3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center" value="Yandex S3" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-trial" parent="quadrant3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF9800;strokeColor=#E65100;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Trial" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-t1" parent="quadrant3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Elasticsearch" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-t2" parent="quadrant3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="TimescaleDB" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-assess" parent="quadrant3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9E9E9E;strokeColor=#424242;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Assess" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-as1" parent="quadrant3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;fontSize=11;align=center" value="Cassandra" vertex="1">
+          <mxGeometry height="30" width="120" x="60" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="quadrant4" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=16;fontStyle=1;startSize=35;swimlaneSize=35" value="Инфраструктура и DevOps" vertex="1">
+          <mxGeometry height="300" width="420" x="40" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-adopt" parent="quadrant4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4CAF50;strokeColor=#2E7D32;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Adopt" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-a1" parent="quadrant4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Kubernetes" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-a2" parent="quadrant4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Docker" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-a3" parent="quadrant4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Terraform" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-a4" parent="quadrant4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="GitLab CI/CD" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-trial" parent="quadrant4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF9800;strokeColor=#E65100;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Trial" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-t1" parent="quadrant4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="ArgoCD" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-t2" parent="quadrant4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Prometheus/Grafana" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-assess" parent="quadrant4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9E9E9E;strokeColor=#424242;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Assess" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-as1" parent="quadrant4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;fontSize=11;align=center" value="Crossplane" vertex="1">
+          <mxGeometry height="30" width="120" x="60" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="quadrant5" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#C62828;fontSize=16;fontStyle=1;startSize=35;swimlaneSize=35" value="Интеграция и события" vertex="1">
+          <mxGeometry height="340" width="420" x="500" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="q5-adopt" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4CAF50;strokeColor=#2E7D32;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Adopt" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="q5-a1" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8BBD0;strokeColor=#C62828;fontSize=11;align=center" value="Apache Kafka" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="q5-a2" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8BBD0;strokeColor=#C62828;fontSize=11;align=center" value="Kafka Streams" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="q5-a3" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8BBD0;strokeColor=#C62828;fontSize=11;align=center" value="Schema Registry" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="q5-a4" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8BBD0;strokeColor=#C62828;fontSize=11;align=center" value="REST/HTTP API" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="q5-trial" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF9800;strokeColor=#E65100;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Trial" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="q5-t1" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="gRPC" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="q5-t2" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Debezium CDC" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="q5-assess" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9E9E9E;strokeColor=#424242;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Assess" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="q5-as1" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;fontSize=11;align=center" value="GraphQL Federation" vertex="1">
+          <mxGeometry height="30" width="120" x="60" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="oHNX_Cn1UYjgzbV7DsO7-1" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8BBD0;strokeColor=#C62828;fontSize=11;align=center" value="Apache Flink" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="quadrant6" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#E0F7FA;strokeColor=#00838F;fontSize=16;fontStyle=1;startSize=35;swimlaneSize=35" value="Архитектурные паттерны" vertex="1">
+          <mxGeometry height="300" width="420" x="960" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="q6-adopt" parent="quadrant6" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4CAF50;strokeColor=#2E7D32;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Adopt" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="q6-a1" parent="quadrant6" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2EBF2;strokeColor=#00838F;fontSize=11;align=center" value="Event-Driven Architecture" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="q6-a2" parent="quadrant6" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2EBF2;strokeColor=#00838F;fontSize=11;align=center" value="Microservices" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="q6-a3" parent="quadrant6" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2EBF2;strokeColor=#00838F;fontSize=11;align=center" value="Domain-Driven Design" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="q6-a4" parent="quadrant6" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2EBF2;strokeColor=#00838F;fontSize=11;align=center" value="Self-Service BI" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="q6-trial" parent="quadrant6" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF9800;strokeColor=#E65100;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Trial" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="q6-t1" parent="quadrant6" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Data Mesh" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="q6-t2" parent="quadrant6" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="CQRS / Event Sourcing" vertex="1">
+          <mxGeometry height="30" width="160" x="240" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="q6-assess" parent="quadrant6" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9E9E9E;strokeColor=#424242;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Assess" vertex="1">
+          <mxGeometry height="25" width="100" x="50" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="q6-as1" parent="quadrant6" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;fontSize=11;align=center" value="MACH Architecture" vertex="1">
+          <mxGeometry height="30" width="120" x="60" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;fontSize=14;fontStyle=1;startSize=25;swimlaneSize=25" value="Легенда" vertex="1">
+          <mxGeometry height="150" width="390" x="40" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-adopt" parent="legend" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4CAF50;strokeColor=#2E7D32;fontSize=10;align=center;fontColor=#FFFFFF" vertex="1">
+          <mxGeometry height="20" width="100" x="40" y="24.5" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-adopt-text" parent="legend" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#000000" value="Adopt — Рекомендовано для производства" vertex="1">
+          <mxGeometry height="20" width="150" x="150" y="24.5" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-trial" parent="legend" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF9800;strokeColor=#E65100;fontSize=10;align=center;fontColor=#FFFFFF" vertex="1">
+          <mxGeometry height="20" width="100" x="40" y="51.5" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-trial-text" parent="legend" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#000000" value="Trial — Пилотное внедрение" vertex="1">
+          <mxGeometry height="20" width="150" x="150" y="51.5" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-assess" parent="legend" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9E9E9E;strokeColor=#424242;fontSize=10;align=center;fontColor=#FFFFFF" vertex="1">
+          <mxGeometry height="20" width="100" x="40" y="78.5" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-assess-text" parent="legend" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#000000" value="Assess — Оценка и исследование" vertex="1">
+          <mxGeometry height="20" width="150" x="150" y="78.5" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-hold" parent="legend" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F44336;strokeColor=#C62828;fontSize=10;align=center;fontColor=#FFFFFF" vertex="1">
+          <mxGeometry height="20" width="100" x="40" y="105.5" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-hold-text" parent="legend" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#000000" value="Hold — Не рекомендуется, устарело" vertex="1">
+          <mxGeometry height="20" width="150" x="150" y="105.5" as="geometry" />
+        </mxCell>
+        <mxCell id="hold-section" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#C62828;fontSize=14;fontStyle=1;startSize=30;swimlaneSize=30" value="Hold — Устаревшие технологии (отказ)" vertex="1">
+          <mxGeometry height="130" width="730" x="380" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="hold1" parent="hold-section" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFCDD2;strokeColor=#C62828;fontSize=11;align=center;fontColor=#B71C1C" value="SQL Server 2008" vertex="1">
+          <mxGeometry height="35" width="130" x="70" y="47.5" as="geometry" />
+        </mxCell>
+        <mxCell id="hold2" parent="hold-section" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFCDD2;strokeColor=#C62828;fontSize=11;align=center;fontColor=#B71C1C" value="PowerBuilder" vertex="1">
+          <mxGeometry height="35" width="130" x="230" y="47.5" as="geometry" />
+        </mxCell>
+        <mxCell id="hold3" parent="hold-section" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFCDD2;strokeColor=#C62828;fontSize=11;align=center;fontColor=#B71C1C" value="Apache Camel (ESB)" vertex="1">
+          <mxGeometry height="35" width="130" x="390" y="47.5" as="geometry" />
+        </mxCell>
+        <mxCell id="hold4" parent="hold-section" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFCDD2;strokeColor=#C62828;fontSize=11;align=center;fontColor=#B71C1C" value="Power BI (legacy)" vertex="1">
+          <mxGeometry height="35" width="130" x="550" y="47.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

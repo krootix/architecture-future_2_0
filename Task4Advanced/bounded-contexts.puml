@@ -1,0 +1,216 @@
+@startuml BoundedContexts
+!theme plain
+skinparam componentStyle rectangle
+skinparam backgroundColor #FEFEFE
+skinparam component {
+  BackgroundColor #E8F5E9
+  BorderColor #2E7D32
+  FontColor #1B5E20
+}
+skinparam package {
+  BackgroundColor #F3E5F5
+  BorderColor #6A1B9A
+  FontColor #4A148C
+  FontStyle bold
+}
+skinparam arrow {
+  Color #6A1B9A
+  FontColor #6A1B9A
+}
+skinparam rectangle {
+  BackgroundColor #E3F2FD
+  BorderColor #1565C0
+  FontColor #0D47A1
+}
+
+' ============================================
+' МЕДИЦИНСКИЙ ДОМЕН
+' ============================================
+package "Медицинский домен" {
+
+  rectangle "Медицинские карты" as BC1 {
+    [Patient]
+    [MedicalCard]
+    [MedicalHistory]
+  }
+
+  rectangle "Диагностика" as BC2 {
+    [DiagnosticOrder]
+    [DiagnosticResult]
+    [TestType]
+  }
+
+  rectangle "Лечение" as BC3 {
+    [Treatment]
+    [Prescription]
+    [TreatmentPlan]
+  }
+
+  rectangle "Медицинские изображения" as BC4 {
+    [MedicalImage]
+    [ImageStudy]
+    [ImageSeries]
+  }
+
+  rectangle "Телемедицина" as BC5 {
+    [Teleconsultation]
+    [VideoSession]
+    [ChatMessage]
+  }
+}
+
+' ============================================
+' ФИНТЕХ-ДОМЕН
+' ============================================
+package "Финтех-домен" {
+
+  rectangle "Платежи и счета" as BC6 {
+    [Account]
+    [Transaction]
+    [Payment]
+  }
+
+  rectangle "Кредитование" as BC7 {
+    [CreditApplication]
+    [CreditAgreement]
+    [Loan]
+  }
+
+  rectangle "Финансовая аналитика" as BC8 {
+    [FinancialMetric]
+    [Report]
+    [Dashboard]
+  }
+
+  rectangle "Страхование" as BC9 {
+    [InsurancePolicy]
+    [InsuranceClaim]
+    [Coverage]
+  }
+
+  rectangle "KYC/AML" as BC10 {
+    [ClientVerification]
+    [AMLCheck]
+    [Compliance]
+  }
+}
+
+' ============================================
+' ДОМЕН КЛИНИК
+' ============================================
+package "Домен клиник" {
+
+  rectangle "Управление клиниками" as BC11 {
+    [Clinic]
+    [Department]
+    [Service]
+  }
+
+  rectangle "Инвентаризация" as BC12 {
+    [InventoryItem]
+    [Drug]
+    [Equipment]
+  }
+
+  rectangle "Управление персоналом" as BC13 {
+    [Doctor]
+    [Nurse]
+    [Staff]
+  }
+
+  rectangle "Расписание" as BC14 {
+    [Schedule]
+    [TimeSlot]
+    [Appointment]
+  }
+}
+
+' ============================================
+' ДОМЕН АНАЛИТИКИ И ДАННЫХ
+' ============================================
+package "Домен аналитики и данных" {
+
+  rectangle "Витрины данных" as BC15 {
+    [DataMart]
+    [Dimension]
+    [Fact]
+  }
+
+  rectangle "Отчетность" as BC16 {
+    [Report]
+    [Template]
+    [Schedule]
+  }
+
+  rectangle "Прогнозирование" as BC17 {
+    [Forecast]
+    [Prediction]
+    [Trend]
+  }
+}
+
+' ============================================
+' ИИ-ДОМЕН
+' ============================================
+package "ИИ-домен" {
+
+  rectangle "ИИ-диагностика" as BC18 {
+    [MLModel]
+    [InferenceResult]
+    [TrainingData]
+  }
+}
+
+' ============================================
+' СВЯЗИ МЕЖДУ КОНТЕКСТАМИ
+' ============================================
+
+' Медицинский домен - внутренние связи
+BC1 --> BC2 : "содержит"
+BC1 --> BC3 : "содержит"
+BC2 --> BC4 : "использует"
+BC2 --> BC18 : "использует"
+BC3 --> BC12 : "использует"
+
+' Медицинский -> Финтех
+BC3 --> BC6 : "вызывает платеж"
+
+' Финтех-домен - внутренние связи
+BC6 --> BC8 : "использует"
+BC7 --> BC10 : "использует"
+BC9 --> BC6 : "использует"
+
+' Домен клиник - внутренние связи
+BC11 --> BC12 : "управляет"
+BC11 --> BC13 : "управляет"
+BC13 --> BC14 : "создает"
+
+' Связи с аналитикой
+BC1 --> BC15 : "обновляет"
+BC2 --> BC15 : "обновляет"
+BC3 --> BC15 : "обновляет"
+BC6 --> BC15 : "обновляет"
+BC7 --> BC15 : "обновляет"
+BC8 --> BC15 : "обновляет"
+BC11 --> BC15 : "обновляет"
+BC12 --> BC15 : "обновляет"
+BC18 --> BC15 : "обновляет"
+
+' ============================================
+' ЛЕГЕНДА
+' ============================================
+note right
+  === Легенда ===
+  <b>Медицинский домен</b> - #F3E5F5
+  <b>Финтех-домен</b> - #F3E5F5
+  <b>Домен клиник</b> - #F3E5F5
+  <b>Домен аналитики</b> - #F3E5F5
+  <b>ИИ-домен</b> - #F3E5F5
+
+  <b>Связи:</b>
+  --> содержит / использует
+  --> вызывает платеж
+  --> обновляет аналитику
+end note
+
+@enduml
