@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0">
   <diagram id="tech-radar" name="Технический радар Будущее 2.0">
-    <mxGraphModel dx="2015" dy="1204" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1400" math="0" shadow="0">
+    <mxGraphModel dx="1914" dy="1144" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1400" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -143,7 +143,7 @@
           <mxGeometry height="30" width="120" x="60" y="260" as="geometry" />
         </mxCell>
         <mxCell id="quadrant5" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#C62828;fontSize=16;fontStyle=1;startSize=35;swimlaneSize=35" value="Интеграция и события" vertex="1">
-          <mxGeometry height="300" width="420" x="500" y="450" as="geometry" />
+          <mxGeometry height="340" width="420" x="500" y="450" as="geometry" />
         </mxCell>
         <mxCell id="q5-adopt" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4CAF50;strokeColor=#2E7D32;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Adopt" vertex="1">
           <mxGeometry height="25" width="100" x="50" y="20" as="geometry" />
@@ -161,19 +161,22 @@
           <mxGeometry height="30" width="160" x="240" y="95" as="geometry" />
         </mxCell>
         <mxCell id="q5-trial" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF9800;strokeColor=#E65100;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Trial" vertex="1">
-          <mxGeometry height="25" width="100" x="50" y="140" as="geometry" />
+          <mxGeometry height="25" width="100" x="50" y="180" as="geometry" />
         </mxCell>
         <mxCell id="q5-t1" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="gRPC" vertex="1">
-          <mxGeometry height="30" width="160" x="60" y="175" as="geometry" />
+          <mxGeometry height="30" width="160" x="60" y="215" as="geometry" />
         </mxCell>
         <mxCell id="q5-t2" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center" value="Debezium CDC" vertex="1">
-          <mxGeometry height="30" width="160" x="240" y="175" as="geometry" />
+          <mxGeometry height="30" width="160" x="240" y="215" as="geometry" />
         </mxCell>
         <mxCell id="q5-assess" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9E9E9E;strokeColor=#424242;fontColor=#FFFFFF;fontSize=13;fontStyle=1" value="Assess" vertex="1">
-          <mxGeometry height="25" width="100" x="50" y="220" as="geometry" />
+          <mxGeometry height="25" width="100" x="50" y="260" as="geometry" />
         </mxCell>
         <mxCell id="q5-as1" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;fontSize=11;align=center" value="GraphQL Federation" vertex="1">
-          <mxGeometry height="30" width="120" x="60" y="260" as="geometry" />
+          <mxGeometry height="30" width="120" x="60" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="oHNX_Cn1UYjgzbV7DsO7-1" parent="quadrant5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8BBD0;strokeColor=#C62828;fontSize=11;align=center" value="Apache Flink" vertex="1">
+          <mxGeometry height="30" width="160" x="60" y="140" as="geometry" />
         </mxCell>
         <mxCell id="quadrant6" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#E0F7FA;strokeColor=#00838F;fontSize=16;fontStyle=1;startSize=35;swimlaneSize=35" value="Архитектурные паттерны" vertex="1">
           <mxGeometry height="300" width="420" x="960" y="450" as="geometry" />

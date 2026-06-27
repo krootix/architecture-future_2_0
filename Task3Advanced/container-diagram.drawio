@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0">
   <diagram id="container-view-fixed" name="C4 Уровень контейнеров — Будущее 2.0">
-    <mxGraphModel dx="1664" dy="995" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1200" math="0" shadow="0">
+    <mxGraphModel dx="1914" dy="1144" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1200" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -26,67 +26,67 @@
           <mxGeometry height="220" width="400" x="40" y="280" as="geometry" />
         </mxCell>
         <mxCell id="med1" parent="med-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CE93D8;strokeColor=#6A1B9A;fontSize=11;align=center;verticalAlign=middle" value="Сервис медицинских карт" vertex="1">
-          <mxGeometry height="40" width="110" x="20" y="40" as="geometry" />
+          <mxGeometry height="40" width="110" x="40" y="40" as="geometry" />
         </mxCell>
         <mxCell id="med2" parent="med-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CE93D8;strokeColor=#6A1B9A;fontSize=11;align=center;verticalAlign=middle" value="Сервис диагностики" vertex="1">
-          <mxGeometry height="40" width="110" x="150" y="40" as="geometry" />
+          <mxGeometry height="40" width="110" x="160" y="40" as="geometry" />
         </mxCell>
         <mxCell id="med3" parent="med-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CE93D8;strokeColor=#6A1B9A;fontSize=11;align=center;verticalAlign=middle" value="Сервис лечения" vertex="1">
-          <mxGeometry height="40" width="100" x="280" y="40" as="geometry" />
+          <mxGeometry height="40" width="100" x="290" y="40" as="geometry" />
         </mxCell>
         <mxCell id="med4" parent="med-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CE93D8;strokeColor=#6A1B9A;fontSize=11;align=center;verticalAlign=middle" value="ИИ-сервисы диагностики" vertex="1">
-          <mxGeometry height="40" width="110" x="20" y="100" as="geometry" />
+          <mxGeometry height="40" width="110" x="40" y="100" as="geometry" />
         </mxCell>
         <mxCell id="med5" parent="med-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CE93D8;strokeColor=#6A1B9A;fontSize=11;align=center;verticalAlign=middle" value="Сервис медицинских изображений" vertex="1">
-          <mxGeometry height="40" width="110" x="150" y="100" as="geometry" />
+          <mxGeometry height="40" width="110" x="160" y="100" as="geometry" />
         </mxCell>
         <mxCell id="med6" parent="med-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CE93D8;strokeColor=#6A1B9A;fontSize=11;align=center;verticalAlign=middle" value="Сервис телемедицины" vertex="1">
-          <mxGeometry height="40" width="100" x="280" y="100" as="geometry" />
+          <mxGeometry height="40" width="100" x="290" y="100" as="geometry" />
         </mxCell>
         <mxCell id="fin-domain" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=14;fontStyle=1;startSize=25;swimlaneSize=25;shadow=1" value="Финтех-домен" vertex="1">
           <mxGeometry height="220" width="360" x="500" y="280" as="geometry" />
         </mxCell>
         <mxCell id="fin1" parent="fin-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center;verticalAlign=middle" value="Сервис счетов и платежей" vertex="1">
-          <mxGeometry height="45" width="140" x="20" y="40" as="geometry" />
+          <mxGeometry height="45" width="140" x="40" y="40" as="geometry" />
         </mxCell>
         <mxCell id="fin2" parent="fin-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center;verticalAlign=middle" value="Сервис кредитования" vertex="1">
-          <mxGeometry height="45" width="140" x="190" y="40" as="geometry" />
+          <mxGeometry height="45" width="140" x="200" y="40" as="geometry" />
         </mxCell>
         <mxCell id="fin3" parent="fin-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center;verticalAlign=middle" value="Сервис страхования" vertex="1">
-          <mxGeometry height="45" width="140" x="20" y="105" as="geometry" />
+          <mxGeometry height="45" width="140" x="40" y="105" as="geometry" />
         </mxCell>
         <mxCell id="fin4" parent="fin-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=11;align=center;verticalAlign=middle" value="Сервис KYC/AML" vertex="1">
-          <mxGeometry height="45" width="140" x="190" y="105" as="geometry" />
+          <mxGeometry height="45" width="140" x="200" y="105" as="geometry" />
         </mxCell>
         <mxCell id="clinic-domain" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontSize=14;fontStyle=1;startSize=25;swimlaneSize=25;shadow=1" value="Домен клиник" vertex="1">
           <mxGeometry height="220" width="360" x="920" y="280" as="geometry" />
         </mxCell>
         <mxCell id="clinic1" parent="clinic-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center;verticalAlign=middle" value="Сервис управления клиниками" vertex="1">
-          <mxGeometry height="45" width="140" x="20" y="40" as="geometry" />
+          <mxGeometry height="45" width="140" x="40" y="40" as="geometry" />
         </mxCell>
         <mxCell id="clinic2" parent="clinic-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center;verticalAlign=middle" value="Сервис инвентаризации" vertex="1">
-          <mxGeometry height="45" width="140" x="190" y="40" as="geometry" />
+          <mxGeometry height="45" width="140" x="200" y="40" as="geometry" />
         </mxCell>
         <mxCell id="clinic3" parent="clinic-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center;verticalAlign=middle" value="Сервис персонала" vertex="1">
-          <mxGeometry height="45" width="140" x="20" y="105" as="geometry" />
+          <mxGeometry height="45" width="140" x="40" y="105" as="geometry" />
         </mxCell>
         <mxCell id="clinic4" parent="clinic-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=11;align=center;verticalAlign=middle" value="Сервис расписания" vertex="1">
-          <mxGeometry height="45" width="140" x="190" y="105" as="geometry" />
+          <mxGeometry height="45" width="140" x="200" y="105" as="geometry" />
         </mxCell>
         <mxCell id="analytics-domain" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontSize=14;fontStyle=1;startSize=25;swimlaneSize=25;shadow=1" value="Домен аналитики и данных" vertex="1">
           <mxGeometry height="220" width="380" x="1340" y="280" as="geometry" />
         </mxCell>
         <mxCell id="analytics1" parent="analytics-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontSize=11;align=center;verticalAlign=middle" value="Сервис витрин данных" vertex="1">
-          <mxGeometry height="45" width="150" x="20" y="40" as="geometry" />
+          <mxGeometry height="45" width="150" x="40" y="40" as="geometry" />
         </mxCell>
         <mxCell id="analytics2" parent="analytics-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontSize=11;align=center;verticalAlign=middle" value="Сервис отчетности" vertex="1">
-          <mxGeometry height="45" width="150" x="200" y="40" as="geometry" />
+          <mxGeometry height="45" width="150" x="210" y="40" as="geometry" />
         </mxCell>
         <mxCell id="analytics3" parent="analytics-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontSize=11;align=center;verticalAlign=middle" value="Сервис прогнозирования" vertex="1">
-          <mxGeometry height="45" width="150" x="20" y="105" as="geometry" />
+          <mxGeometry height="45" width="150" x="40" y="105" as="geometry" />
         </mxCell>
         <mxCell id="analytics4" parent="analytics-domain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontSize=11;align=center;verticalAlign=middle" value="Сервис метаданных" vertex="1">
-          <mxGeometry height="45" width="150" x="200" y="105" as="geometry" />
+          <mxGeometry height="45" width="150" x="210" y="105" as="geometry" />
         </mxCell>
         <mxCell id="event-platform" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;shadow=1" value="Событийная платформа (Apache Kafka)" vertex="1">
           <mxGeometry height="50" width="1200" x="380" y="540" as="geometry" />
@@ -232,6 +232,15 @@
         </mxCell>
         <mxCell id="leg6-text" parent="legend" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#000000" value="Легаси-системы" vertex="1">
           <mxGeometry height="25" width="100" x="1610" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="_vKgdzDuC1O0-JrUCITA-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;shadow=1;strokeWidth=3" value="Apache Flink (Stream Processing &amp;amp; Transformations)" vertex="1">
+          <mxGeometry height="42.5" width="290" x="40" y="543.75" as="geometry" />
+        </mxCell>
+        <mxCell id="_vKgdzDuC1O0-JrUCITA-2" edge="1" parent="1" source="_vKgdzDuC1O0-JrUCITA-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="event-platform">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="560" as="sourcePoint" />
+            <mxPoint x="640" y="600" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
